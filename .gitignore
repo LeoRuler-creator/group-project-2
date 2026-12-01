@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private credentials
+service-account*.json
+*private-key*
+*serviceAccountKey*
+
+#IMPORTANT NOTE: this file is used to create rules preventing common sensitive files from being committed to the repository. 
+#If you need to add additional rules, please do so here. 
+#If you need to commit a file that is currently ignored, you can use the command `git add -f <file>` to force it to be added.
+#Thank you for helping to keep our repository secure! - Andrea :D
+

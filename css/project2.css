@@ -1,0 +1,96 @@
+
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF0F6;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Main Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Application Header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form Card */
+.form-card {
+    background-color: white;
+    width: 350px;
+    max-width: 90%;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+
+/* Paragraphs */
+p {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 9px;
+    box-sizing: border-box;
+    border: 1px solid #999;
+    border-radius: 3px;
+}
+
+/* Register Button */
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 20px;
+    background-color: #216DB0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #18558C;
+}
+
+/* Login Link */
+.login-link {
+    margin-top: 20px;
+}
+
+a {
+    color: #216DB0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Feedback Message */
+#authMessage {
+    font-weight: bold;
+}

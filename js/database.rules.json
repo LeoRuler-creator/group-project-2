@@ -1,8 +1,13 @@
 {
-    "rules": {
-        "volunteers": {
-            ".read": "auth != null",
-            ".write": "auth != null"
-        }
+  "rules": {
+    "volunteers": {
+      ".read": "auth != null && auth.uid == 'n59rUaCO3fVxwpTm7TqRzpjKXLW2'",
+      ".write": "auth != null && auth.uid == 'n59rUaCO3fVxwpTm7TqRzpjKXLW2'",
+
+      "$uid": {
+        ".read": "auth != null && (auth.uid == $uid || auth.uid == 'n59rUaCO3fVxwpTm7TqRzpjKXLW2')",
+        ".write": "auth != null && (auth.uid == 'n59rUaCO3fVxwpTm7TqRzpjKXLW2' || (auth.uid == $uid && !data.exists()))"
+      }
     }
+  }
 }
