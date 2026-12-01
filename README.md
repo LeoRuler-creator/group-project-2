@@ -4,7 +4,7 @@
 
 This project is a cloud-based web application designed to help community organizations manage volunteer registrations, contact information, availability, preferred roles, and status.
 
-The application uses Firebase Realtime Database for cloud-based data storage and realtime synchronization.
+The application uses Firebase Realtime Database for cloud-based data storage and realtime synchronization, along with Firebase Authentication for secure user access.
 
 ## 2. Technologies Used
 
@@ -18,11 +18,13 @@ The application uses Firebase Realtime Database for cloud-based data storage and
 
 ## 3. Project Features
 
+- User registration, login, and logout
 - Volunteer registration
 - View registered volunteers
 - Edit volunteer information
-- Delete volunteer records
+- Delete volunteer records with confirmation
 - Realtime data synchronization
+- Automatic generation of volunteer IDs
 - Input validation and error handling
 - User authentication and database security
 - Responsive user interface
@@ -45,55 +47,70 @@ Each volunteer record contains the following fields:
 
 ## 5. Firebase Files
 
-| File                   | Description                                             |
-| ---------------------- | ------------------------------------------------------- |
-| js/firebase-config.js  | Firebase initialization and database configuration      |
-| js/firebase-test.html  | Firebase authentication and database connection testing |
-| js/sample-data.json    | Sample volunteer records                                |
-| js/database.rules.json | Firebase Realtime Database security rules               |
+| File                   | Description                                                         |
+| ---------------------- | ------------------------------------------------------------------- |
+| js/firebase-config.js  | Firebase initialization, database, and authentication configuration |
+| js/firebase-test.html  | Firebase authentication and database connection testing             |
+| js/sample-data.json    | Sample volunteer records                                            |
+| js/database.rules.json | Firebase Realtime Database security rules                           |
 
 ## 6. Setup Instructions
 
 1. Clone the GitHub repository.
 2. Open the project folder in Visual Studio Code.
 3. Install the Live Server extension if needed.
-4. Open the application using Live Server.
-5. Use the configured Firebase project.
-6. Sign in with an authorized Firebase user account to access volunteer records.
+4. Open `js/volunteerRegistration.html` using Live Server.
+5. Register a new account or sign in with an existing account.
+6. Access the volunteer management features.
 
 Firebase is initialized in `js/firebase-config.js`.
 
 The database security rules require authenticated users to access volunteer records.
 
-## 7. Firebase Testing
+## 7. Application Testing
 
-The following tests have been completed successfully:
+The following features have been tested successfully:
 
 - Firebase connection
-- Firebase Authentication
+- User registration
+- User login and logout
 - Unauthorized database access restriction
+- Creating volunteer records
 - Reading volunteer records
-- Writing volunteer records
+- Updating volunteer records
+- Deleting volunteer records with confirmation
+- Realtime data synchronization using `onValue()`
 - Automatic generation of volunteer IDs
+- Required field validation
+- Email validation
+- Error handling
+- Responsive user interface
 
 ## 8. Group Members and Responsibilities
 
-| Group Member | Assigned Part | Responsibilities                                                                                            |
-| ------------ | ------------- | ----------------------------------------------------------------------------------------------------------- |
-| shadowmanach | Part A & E    | User interface development and initial GitHub setup                                                         |
-| Jeongwon Lim | Part B & E    | Firebase configuration, database structure, database integration, testing, and README documentation         |
-| holly        | Part C        | CRUD operations and realtime data synchronization                                                           |
-| suki         | Part D        | Input validation, authentication, security rules, and error handling                                        |
-| All Members  | Part E        | GitHub collaboration, feature branch development, regular commits, pull requests, code reviews, and merging |
+| Group Member                | Assigned Part | Responsibilities                                                                                            |
+| --------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------- |
+| Leo Dasios (shadowmonach)   | Part A & E    | User interface development and initial GitHub setup                                                         |
+| Eileen(Jeongwon Lim)        | Part B & E    | Firebase configuration, database structure, database integration, testing, and README documentation         |
+| Holly Cundle (qwq)          | Part C        | CRUD operations and realtime data synchronization                                                           |
+| Andrea Pichinte Cruz (suki) | Part D        | Input validation, authentication, security rules, and error handling                                        |
+| All Members                 | Part E        | GitHub collaboration, feature branch development, regular commits, pull requests, code reviews, and merging |
 
-All group members are responsible for GitHub collaboration, feature branches, regular commits, pull requests, and code reviews.
+All group members contributed to the project through GitHub collaboration, feature branches, commits, pull requests, and code reviews.
 
 ## 9. Development Status
 
-- Part A: In progress
-- Part B: Firebase setup and database testing completed
-- Part C: Pending integration
-- Part D: Pending integration
-- Part E: In progress
+| Part   | Description                                  | Status    |
+| ------ | -------------------------------------------- | --------- |
+| Part A | User Interface Development                   | Completed |
+| Part B | Firebase Realtime Database Integration       | Completed |
+| Part C | CRUD Operations and Realtime Synchronization | Completed |
+| Part D | Validation, Authentication, and Security     | Completed |
+| Part E | GitHub Collaboration and Version Control     | Completed |
 
-This README will be updated as development progresses.
+All project requirements have been implemented, integrated, and tested.
+
+## 10. GitHub Repository
+
+https://github.com/LeoRuler-creator/group-project-2
+
